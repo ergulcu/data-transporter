@@ -18,7 +18,7 @@ services:
       - datatransporter-data:/data
 
   postgres:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_DB: shop
       POSTGRES_USER: shop
@@ -30,7 +30,7 @@ services:
       retries: 30
 
   mysql:
-    image: mysql:8.4
+    image: mysql:26.10
     environment:
       MYSQL_DATABASE: shop
       MYSQL_USER: shop
